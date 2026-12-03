@@ -177,4 +177,4 @@ whisper와 요약기를 가짜 명령으로 바꿔서 모델 없이 실행합니
 
 MIT
 
-<p align="right">[![방문자 수](https://hits.sh/github.com/msk226/meeting-notes.svg?label=방문자&color=FF6B6B&labelColor=555555&style=flat-square)](https://hits.sh/github.com/msk226/meeting-notes/)</p>
+<p align="right"><a href="https://hits.sh/github.com/msk226/meeting-notes/"><img alt="방문자 수" src="https://hits.sh/github.com/msk226/meeting-notes.svg?label=%EB%B0%A9%EB%AC%B8%EC%9E%90&amp;color=FF6B6B&amp;labelColor=555555&amp;style=flat-square"></a></p>
